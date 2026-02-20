@@ -8,8 +8,11 @@ using test_course_20_AbuHadhoud_Console.section8.part3;
 using test_course_20_AbuHadhoud_Console.section8.part4;
 using test_course_20_AbuHadhoud_Console.section10.part1;
 using test_course_20_AbuHadhoud_Console.section10.part2;
+<<<<<<< HEAD
 using test_course_20_AbuHadhoud_Console.section10.part5;
 
+=======
+>>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
 
 namespace test_course_20_AbuHadhoud_Console
 {
@@ -157,6 +160,7 @@ namespace test_course_20_AbuHadhoud_Console
                         Binary_Serialization_Example binary = new Binary_Serialization_Example();
                         binary.RunDemo();
             */
+<<<<<<< HEAD
 
             /*
                         //section 10 part1
@@ -174,6 +178,18 @@ namespace test_course_20_AbuHadhoud_Console
             obj.Display();
 
 
+=======
+
+            /*
+                        //section 10 part1
+                        TypeClass typeClass = new TypeClass();
+                        typeClass.method();
+            */
+
+            //section 10 part2
+            Navigate_String_Library_Using_Reflection_Example obj = new Navigate_String_Library_Using_Reflection_Example();
+            obj.Display();
+>>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
         }
     }
 }
