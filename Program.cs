@@ -10,6 +10,8 @@ using test_course_20_AbuHadhoud_Console.section10.part1;
 using test_course_20_AbuHadhoud_Console.section10.part2;
 <<<<<<< HEAD
 using test_course_20_AbuHadhoud_Console.section10.part5;
+using test_course_20_AbuHadhoud_Console.section10.part6;
+
 
 =======
 >>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
@@ -174,7 +176,7 @@ namespace test_course_20_AbuHadhoud_Console
             obj.Display();
 */
 
-            Example_2_Dynamically_Create_Objects_and_Invoke_Methods obj = new Example_2_Dynamically_Create_Objects_and_Invoke_Methods();
+            RwCustomAttributes obj = new RwCustomAttributes();
             obj.Display();
 
 
