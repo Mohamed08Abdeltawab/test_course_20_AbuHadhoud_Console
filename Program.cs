@@ -13,6 +13,7 @@ using test_course_20_AbuHadhoud_Console.section10.part5;
 using test_course_20_AbuHadhoud_Console.section10.part6;
 using test_course_20_AbuHadhoud_Console.section10.part7;
 using test_course_20_AbuHadhoud_Console.section13.part2;
+using test_course_20_AbuHadhoud_Console.section13.part3;
 
 =======
 >>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
@@ -186,9 +187,14 @@ namespace test_course_20_AbuHadhoud_Console
                         ValidationExample obj = new ValidationExample();
                         obj.Display();
             */
+
+/*
             Generic_Methods generic_Methods = new Generic_Methods();
             generic_Methods.Display();
+*/
 
+            Generic_Classes generic_Classes = new Generic_Classes();
+            generic_Classes.Display();
 
 =======
 
