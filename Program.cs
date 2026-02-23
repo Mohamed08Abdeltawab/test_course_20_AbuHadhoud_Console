@@ -14,6 +14,7 @@ using test_course_20_AbuHadhoud_Console.section10.part6;
 using test_course_20_AbuHadhoud_Console.section10.part7;
 using test_course_20_AbuHadhoud_Console.section13.part2;
 using test_course_20_AbuHadhoud_Console.section13.part3;
+using test_course_20_AbuHadhoud_Console.section14.part2;
 
 =======
 >>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
@@ -192,10 +193,12 @@ namespace test_course_20_AbuHadhoud_Console
             Generic_Methods generic_Methods = new Generic_Methods();
             generic_Methods.Display();
 */
-
+/*
             Generic_Classes generic_Classes = new Generic_Classes();
             generic_Classes.Display();
+*/
 
+<<<<<<< HEAD
 =======
 
             /*
@@ -208,6 +211,10 @@ namespace test_course_20_AbuHadhoud_Console
             Navigate_String_Library_Using_Reflection_Example obj = new Navigate_String_Library_Using_Reflection_Example();
             obj.Display();
 >>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
+=======
+            Writing_to_Registry obj = new Writing_to_Registry();
+            obj.Dispay();
+>>>>>>> 094d4d0 (section14 part2 -> Writing to Registry)
         }
     }
 }
