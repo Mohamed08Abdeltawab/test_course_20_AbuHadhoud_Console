@@ -8,16 +8,14 @@ using test_course_20_AbuHadhoud_Console.section8.part3;
 using test_course_20_AbuHadhoud_Console.section8.part4;
 using test_course_20_AbuHadhoud_Console.section10.part1;
 using test_course_20_AbuHadhoud_Console.section10.part2;
-<<<<<<< HEAD
 using test_course_20_AbuHadhoud_Console.section10.part5;
 using test_course_20_AbuHadhoud_Console.section10.part6;
 using test_course_20_AbuHadhoud_Console.section10.part7;
 using test_course_20_AbuHadhoud_Console.section13.part2;
 using test_course_20_AbuHadhoud_Console.section13.part3;
 using test_course_20_AbuHadhoud_Console.section14.part2;
+using test_course_20_AbuHadhoud_Console.section14.part3;
 
-=======
->>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
 
 namespace test_course_20_AbuHadhoud_Console
 {
@@ -165,7 +163,6 @@ namespace test_course_20_AbuHadhoud_Console
                         Binary_Serialization_Example binary = new Binary_Serialization_Example();
                         binary.RunDemo();
             */
-<<<<<<< HEAD
 
             /*
                         //section 10 part1
@@ -198,8 +195,7 @@ namespace test_course_20_AbuHadhoud_Console
             generic_Classes.Display();
 */
 
-<<<<<<< HEAD
-=======
+
 
             /*
                         //section 10 part1
@@ -210,11 +206,21 @@ namespace test_course_20_AbuHadhoud_Console
             //section 10 part2
             Navigate_String_Library_Using_Reflection_Example obj = new Navigate_String_Library_Using_Reflection_Example();
             obj.Display();
->>>>>>> e2d53a1 (section10 part4 -> Navigate String Library Using Reflection Example)
-=======
             Writing_to_Registry obj = new Writing_to_Registry();
+            /*
+                        Generic_Methods generic_Methods = new Generic_Methods();
+                        generic_Methods.Display();
+            */
+            /*
+                        Generic_Classes generic_Classes = new Generic_Classes();
+                        generic_Classes.Display();
+            */
+            /*
+                        Writing_to_Registry obj = new Writing_to_Registry();
+                        obj.Dispay();
+            */
+            Reading_from_Registry obj = new Reading_from_Registry();
             obj.Dispay();
->>>>>>> 094d4d0 (section14 part2 -> Writing to Registry)
         }
     }
 }
