@@ -12,6 +12,10 @@ namespace test_course_20_AbuHadhoud_Console.section20.part05
             Thread t2 = new Thread(Method2);
             t2.Start();
 
+            //if i need to wait for finish of thread then execute main
+            t.Join();
+            t2.Join();
+
             for (int i = 1; i <= 10; i++)
             {
                 Console.WriteLine("Main Thread: " + i);
